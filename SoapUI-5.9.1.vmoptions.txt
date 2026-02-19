@@ -1,0 +1,50 @@
+-XX:MinHeapFreeRatio=20
+-XX:MaxHeapFreeRatio=40
+-Xms128m
+-Xmx1000m
+-Dsoapui.properties=soapui.properties
+-Dsoapui.home=C:\Program Files\SmartBear\SoapUI-5.9.1/bin
+-Dsoapui.ext.libraries=C:\Program Files\SmartBear\SoapUI-5.9.1/bin/ext
+-Dsoapui.ext.listeners=C:\Program Files\SmartBear\SoapUI-5.9.1/bin/listeners
+-Dsoapui.ext.actions=C:\Program Files\SmartBear\SoapUI-5.9.1/bin/actions
+-Dwsi.dir=C:\Program Files\SmartBear\SoapUI-5.9.1/wsi-test-tools
+-Djava.library.path=C:\Program Files\SmartBear\SoapUI-5.9.1/bin
+-Djava.util.Arrays.useLegacyMergeSort=true
+-splash:SoapUI-Spashscreen.png
+-Dlog4j2.formatMsgNoLookups=true
+--add-opens
+java.base/java.lang=ALL-UNNAMED
+--add-opens
+java.base/java.lang.invoke=ALL-UNNAMED
+--add-opens
+java.desktop/java.beans=ALL-UNNAMED
+--add-opens
+java.desktop/javax.swing.plaf=ALL-UNNAMED
+--add-opens
+java.desktop/javax.swing.plaf.basic=ALL-UNNAMED
+--add-opens
+java.base/java.util=ALL-UNNAMED
+--add-opens
+java.base/java.lang.reflect=ALL-UNNAMED
+--add-opens
+java.base/java.util.concurrent.atomic=ALL-UNNAMED
+--add-opens
+java.xml/com.sun.org.apache.xerces.internal.util=ALL-UNNAMED
+--add-opens
+java.base/java.net=ALL-UNNAMED
+--add-opens
+java.desktop/java.awt=ALL-UNNAMED
+--add-opens
+java.desktop/javax.swing=ALL-UNNAMED
+--add-opens
+java.base/sun.net.www=ALL-UNNAMED
+--add-opens
+java.base/sun.net.www.protocol.https=ALL-UNNAMED
+--add-opens
+java.base/sun.net.www.protocol.http=ALL-UNNAMED
+--add-opens
+jdk.jdi/com.sun.jdi=ALL-UNNAMED
+--add-opens
+java.prefs/java.util.prefs=ALL-UNNAMED
+-Dsoapui.https.protocols=SSLv3,TLSv1.2
+
